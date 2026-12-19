@@ -43,6 +43,8 @@ def generate_answer(question: str, category: str, contexts: list[dict]) -> dict:
         "model": OLLAMA_MODEL,
         "prompt_version": str(prompt_cfg.get("version", "unknown")),
         "latency_ms": latency_ms,
-        "prompt_tokens": data.get("prompt_eval_count", 0),
-        "completion_tokens": data.get("eval_count", 0),
+        "prompt_tokens": int(data.get("prompt_eval_count") or 0),
+        "completion_tokens": int(data.get("eval_count") or 0),
+        "system_prompt": prompt_cfg["system_prompt"],
+        "user_prompt": user_prompt,
     }
