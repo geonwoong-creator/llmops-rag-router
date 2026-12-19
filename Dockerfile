@@ -7,6 +7,8 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY src/ ./src/
 COPY models/ ./models/
+COPY data/ ./data/
+COPY prompts/ ./prompts/
 
 EXPOSE 8000
 
