@@ -84,7 +84,8 @@ llmops-rag-router/
 ![Langfuse RAG Trace](docs/assets/langfuse-trace.png)
 
 * **SDK:** `langfuse==5.3.0` (US region: `https://us.cloud.langfuse.com`)
-* **트레이스 계층:** `/ask` 요청 1건당 `rag-ask` 루트 아래 `intent-router` → `rag-retrieval` → `ollama-llm` 스팬/제너레이션을 기록하여 병목 구간, 검색 문서 거리(distance), 입출력 토큰 수를 추적합니다.
+* **트레이스 계층:** `/ask` 요청 1건당 `rag-ask` 루트 아래 `intent-router` (`0.00s`) → `rag-retrieval` (`0.02s`) → `ollama-llm` (`0.23s`, `157 tokens`) 순으로 기록해 병목 구간(대부분 LLM 생성 단계)과 검색 문서 거리, 입출력 토큰을 추적합니다.
+* **트레이스로 발견한 사각지대:** 자동 평가(`O4`: *"Can I pay my subscription using Bitcoin or cryptocurrency?"*)는 거절 답변 덕분에 통과했지만, 트레이스를 열어보니 결제 수단 문의가 `category: general`로 라우팅된 것을 확인했습니다. 범위 외 문항에도 라우터 점검이 필요하며, `confidence` 임계치 기반 전체 검색 폴백을 다음 개선 과제로 도출했습니다.
 * **보안·CI 분리:** `.env`는 `.gitignore`와 `.dockerignore`로 제외하고 `docker-compose.yml`의 `env_file`(`required: false`)로 런타임에만 주입합니다.
 
 ## 5. Quick Start
