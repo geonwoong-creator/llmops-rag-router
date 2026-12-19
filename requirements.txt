@@ -7,3 +7,5 @@ pydantic
 chromadb
 httpx
 pyyaml
+
+pytest

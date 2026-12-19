@@ -1,0 +1,61 @@
+label,text
+billing,My monthly invoice total looks incorrect
+billing,How do I update my credit card on file
+billing,I see a duplicate charge on my bank statement
+billing,Please refund the extra payment on my account
+billing,Can I download past receipts and PDF bills
+billing,Where do I view my payment history
+billing,My credit card payment was declined today
+billing,I was billed twice during renewal
+billing,What is the refund window for an annual subscription
+billing,Are monthly charges refundable after renewal
+billing,I need a copy of last month invoice PDF
+billing,How long does a duplicate billing reversal take
+billing,Can you send the tax receipt for my last payment
+billing,My company needs billing documents for accounting
+billing,Change the card used for automatic renewal
+billing,Why did I receive two charges this billing period
+billing,Requesting money back for an annual purchase
+billing,Download billing invoice from account settings
+billing,I paid twice by mistake please help with refund
+billing,Need help finding previous subscription payment records
+technical,The API keeps returning internal server error 500
+technical,Docker container exits with out of memory error
+technical,Database connection keeps timing out under load
+technical,My authentication token expired too early
+technical,I cannot log in because my account is locked out
+technical,Too many wrong password attempts froze my login
+technical,How do I reset my forgotten login credentials
+technical,The password recovery email link already expired
+technical,Send me a new link to recover my password
+technical,How long does account lockout stay active
+technical,Server returns HTTP 500 when calling the REST endpoint
+technical,Should I retry failed API calls with backoff
+technical,Where can I find the request ID for debugging
+technical,Check if the service outage is on the status page
+technical,Password reset email never arrived in my inbox
+technical,User login stays blocked after several failed tries
+technical,SSL handshake failure when connecting to the API
+technical,Webhook delivery is failing with timeout errors
+technical,Application crashes on startup with runtime exception
+technical,Unable to unlock account after repeated sign in failures
+general,What days and times is your support team open
+general,Are you available on weekends and public holidays
+general,Where can I download the product brochure
+general,Can I schedule a product demo next week
+general,Who should I email about a business partnership
+general,Looking for general contact info for sales inquiries
+general,How do I move from Basic to Pro tier
+general,Can I upgrade my plan anytime in settings
+general,How is proration handled when switching tiers
+general,I want to upgrade my subscription to a higher tier
+general,What are your regular office support hours
+general,Do you prorate the price difference for plan changes
+general,Can we discuss a reseller or partner collaboration
+general,Where can I find your general email address
+general,Tell me about upgrading to an enterprise tier
+general,How do plan changes affect the remaining month
+general,I need general information about your company
+general,Can someone walk me through the product features
+general,Is customer service open during Korean holidays
+general,How do I switch tiers inside account settings

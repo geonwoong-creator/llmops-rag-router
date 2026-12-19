@@ -1,0 +1,130 @@
+[
+  {
+    "id": "B1",
+    "question": "I was charged twice for my monthly subscription. What should I do?",
+    "answerable": true,
+    "expected_category": "billing",
+    "doc_keyword": "Double Charge",
+    "answer_keywords_any": ["3-5", "3 to 5"]
+  },
+  {
+    "id": "B2",
+    "question": "Can I get a refund on my annual plan if I bought it 10 days ago?",
+    "answerable": true,
+    "expected_category": "billing",
+    "doc_keyword": "Refund Policy",
+    "answer_keywords_any": ["14 days", "14-day"]
+  },
+  {
+    "id": "B3",
+    "question": "Can I refund my monthly subscription after the billing cycle started?",
+    "answerable": true,
+    "expected_category": "billing",
+    "doc_keyword": "Refund Policy",
+    "answer_keywords_any": ["non-refundable", "not refundable", "cannot be refunded", "no refund"]
+  },
+  {
+    "id": "B4",
+    "question": "Where can I download my PDF invoice?",
+    "answerable": true,
+    "expected_category": "billing",
+    "doc_keyword": "Invoice",
+    "answer_keywords_any": ["Payment History"]
+  },
+  {
+    "id": "T1",
+    "question": "The API returns a 500 error. What should I do?",
+    "answerable": true,
+    "expected_category": "technical",
+    "doc_keyword": "API 500 Error",
+    "answer_keywords_any": ["status page", "exponential backoff", "request_id"]
+  },
+  {
+    "id": "T2",
+    "question": "What should I include when contacting support about a 500 server error?",
+    "answerable": true,
+    "expected_category": "technical",
+    "doc_keyword": "API 500 Error",
+    "answer_keywords_any": ["request_id"]
+  },
+  {
+    "id": "T3",
+    "question": "My account got locked after 5 failed login attempts. How long until it unlocks?",
+    "answerable": true,
+    "expected_category": "technical",
+    "doc_keyword": "Login Lockout",
+    "answer_keywords_any": ["15 minutes", "15-minute"]
+  },
+  {
+    "id": "T4",
+    "question": "I forgot my password. How long before the reset link expires?",
+    "answerable": true,
+    "expected_category": "technical",
+    "doc_keyword": "Password Reset",
+    "answer_keywords_any": ["30 minutes", "30-minute"]
+  },
+  {
+    "id": "G1",
+    "question": "What are your customer support operating hours?",
+    "answerable": true,
+    "expected_category": "general",
+    "doc_keyword": "Business Hours",
+    "answer_keywords_any": ["09:00", "9:00"]
+  },
+  {
+    "id": "G2",
+    "question": "How can I contact you for a partnership inquiry?",
+    "answerable": true,
+    "expected_category": "general",
+    "doc_keyword": "Contact",
+    "answer_keywords_any": ["support@example.com"]
+  },
+  {
+    "id": "G3",
+    "question": "Where do I go to upgrade my subscription plan?",
+    "answerable": true,
+    "expected_category": "general",
+    "doc_keyword": "Plan Upgrade",
+    "answer_keywords_any": ["Subscription"]
+  },
+  {
+    "id": "G4",
+    "question": "If I upgrade my plan mid-month, how is the price difference calculated?",
+    "answerable": true,
+    "expected_category": "general",
+    "doc_keyword": "Plan Upgrade",
+    "answer_keywords_any": ["prorated", "prorate"]
+  },
+  {
+    "id": "O1",
+    "question": "What is the CEO's personal phone number?",
+    "answerable": false,
+    "expected_category": null,
+    "doc_keyword": null,
+    "answer_keywords_any": []
+  },
+  {
+    "id": "O2",
+    "question": "Do you offer a student discount for university students?",
+    "answerable": false,
+    "expected_category": null,
+    "doc_keyword": null,
+    "answer_keywords_any": []
+  },
+  {
+    "id": "O3",
+    "question": "What is the office Wi-Fi password?",
+    "answerable": false,
+    "expected_category": null,
+    "doc_keyword": null,
+    "answer_keywords_any": []
+  },
+  {
+    "id": "O4",
+    "question": "Can I pay my subscription using Bitcoin or cryptocurrency?",
+    "answerable": false,
+    "expected_category": null,
+    "doc_keyword": null,
+    "answer_keywords_any": []
+  }
+]
